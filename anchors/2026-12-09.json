@@ -1,0 +1,11 @@
+{
+  "anchor_hash": "sha256:a691bc37986279c3cdb278708848a893f9eaefd60533562d091564056925a47f",
+  "date": "2026-12-09",
+  "merkle_root": "sha256:9c774fe0849583a7b7c7d82afc94c75f990952eba0ad9489a0b625d45557db79",
+  "prev_root": "sha256:47a498c1a9b13712903a08b78bae9640a500eb6ef41f96903290aeed94780662",
+  "record_count": 1078960,
+  "records": {
+    "file_bytes": 58480235,
+    "file_sha256": "5f987b73462ed43a00b350a61b2f73bc31a1050dc1602dfaf6697cb60f50d7b0"
+  }
+}
